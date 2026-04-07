@@ -1,7 +1,4 @@
 <template>
-  <div class="main-container">
-    <h1>Content Manager</h1>
-
     <div
         v-for="(item, index) in items"
         :key="item.id"
@@ -54,15 +51,6 @@
         </div>
       </div>
     </div>
-
-    <pre class="debug-panel">
-selectedRefId: {{ selectedRefId }}
-currentListItem: {{ currentListItem }}
-dialogOpenedFromIndex: {{ dialogOpenedFromIndex }}
-itemCountWithIssues: {{ itemCountWithIssues }}
-hasUnsavedChanges: {{ hasUnsavedChanges }}
-    </pre>
-  </div>
 </template>
 
 <script setup lang="ts">
@@ -177,23 +165,9 @@ function handlePrimaryAction(): void {
 function closeDialog(): void {
   isDialogOpen.value = false;
 }
-
-function resetAllItems(): void {
-  currentListItem.value = null;
-  selectedRefId.value = null;
-  dialogOpenedFromIndex.value = null;
-  isDialogOpen.value = false;
-  hasUnsavedChanges.value = false;
-}
 </script>
 
 <style scoped>
-.main-container {
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 24px;
-}
-
 .list-item {
   border: 1px solid #d1d5db;
   padding: 16px;
