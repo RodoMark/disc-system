@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import FrankenComponent from './components/FrankenComponent.vue'
+import Main from './components/Main.vue'
 </script>
 
 <template>
-  <FrankenComponent />
+  <Main />
 </template>
