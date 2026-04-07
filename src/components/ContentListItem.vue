@@ -80,5 +80,6 @@ function closeDialog(): void {
 .list-item__actions {
   display: flex;
   gap: 8px;
+  justify-content: flex-end;
 }
 </style>
